@@ -1,0 +1,1 @@
+Hello, and welcome to my technical writing portfolio! I've been a programmer writer, content developer, and technical writer for over thirty years. I have worked on a wide range of products, projects, and technologies.
