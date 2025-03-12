@@ -2,6 +2,10 @@ I wrote this content for the Windows 95/98/NT SDK, which shipped as part of the 
 
 The solution to this was Windows Installer, a technology still in use today. Windows Installer is a service that runs in Windows that parses installer files containing metadata about the installation along with the actual software to be installed, then executes the instructions to add the software to Windows.
 
+
+***
+
+
 <BODY BGCOLOR = #FFFFFF TEXT = #000000>
 
 <h1><a name="_msi_legal_information"></a>Legal Information</h1>
@@ -13319,13 +13323,4 @@ You can use the following functions with the summary information properties:</p>
 <p>
 <a href="qref_65ys.htm"><b>MsiSummaryInfoPersist</b></a></p>
 <p>
-<a href="qref_9bax.htm"><b>MsiSummaryInfoSetProperty</b></a></p>
-
-<h4><a name="_msi_installer_state_access_functions"></a>Installer State Access Functions</h4>
-<p>
-You can use the following functions to change or monitor the installer state:</p>
-<p>
-<a href="qref_86xx.htm"><b>MsiGetLanguage</b></a></p>
-<p>
-<a href="qref_7jhg.htm"><b>MsiGetLastErrorRecord</b></a></p>
-<p
+<a href="qref_9bax.htm"><b>MsiSummaryInfoSetProperty</b></a></
