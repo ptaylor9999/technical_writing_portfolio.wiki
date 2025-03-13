@@ -1,0 +1,49 @@
+# Welcome!
+
+<img src="https://media.licdn.com/dms/image/v2/C5603AQG-p8aXhoZNqg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1563298782236?e=1747267200&v=beta&t=HMiCzDevMigM8QkYjtitrJzTCOMlIf2Zrp3FB05H7Lg" width=80 height=80>
+
+Hello, and welcome to my technical writing portfolio! I've been a programmer writer, content developer, and technical writer for over thirty years. I have worked on a wide range of products, projects, and technologies. This wiki is a comprehensive, but not complete sample of the projects I've worked on.
+
+## ByteDance/TikTok
+
+At ByteDance/TikTok, I'm the lead Technical Writer for the TikTok Shop API. TikTok Shop is an e-Commerce platform within TikTok that allows Sellers to set up a TikTok Shop and partner with TikTok influencers to sell products via short-form video. The TikTok Shop API is used to create connectors to e-Commerce platforms such as Shopify or Salesforce, as well as integrations for logistics and shipping providers. When I joined the team, the documentation was in need of reorganization and rewriting to bring it up to industry standards. 
+
+My first project was to create a new [Getting Started](https://partner.tiktokshop.com/docv2/page/6789f6f818828103147a8b05) section with multiple learning paths to help new Service Partners and Developer Partners learn how to onboard to the platform and in the case of developers, make their first API call. I wrote all of the new content, including rewriting outdated code samples.
+
+## Amazon Ads
+
+I was the Lead Programmer Writer for the [Amazon Ads API](https://advertising.amazon.com/API/docs) from 2019-2024. When I joined the team, the API was a small project that exposed eight RESTful resources for a single advertising program. As the API grew to almost 900 RESTful resource across 14 advertising programs. I wrote hundreds of pages of documentation about onboarding to the API, authentication and authorization, how to use the API, and API references. The original API references were all hand-written in markdown by the gateway engineers, and I converted them by hand to Swagger/OpenAPI specifications so they could be rendered using [swagger-ui](https://github.com/swagger-api/swagger-ui).
+
+This was the Amazon Ads Developer Portal when I joined the team: 
+
+<img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/Screenshot%202025-03-04%20142653.png?raw=true" height=50% width=50% />
+
+&nbsp;
+
+And this is the Amazon Ads Advanced Tool Center five years later under my leadership:
+
+<img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2248.PNG?raw=true" height=30% width=30%/><img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2249.PNG?raw=true" height=30% width=30%/><img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2250.PNG?raw=true" height=30% width=30%/>
+
+## Microsoft - Patterns and Practices - Azure Customer Advisory Team (CAT)
+
+I joined the Patterns and Practices team in Azure CAT in 2016 as a Content Developer creating content for the [Azure Architecture Center](). The Patterns and Practices team had previously been in the Engineering Excellence organization and its charter was to teach customers about design patterns and best practices. When the team moved to Azure CAT, the charter transformed into developing design patterns for the cloud (Azure) and best practices for implementing architectures. 
+
+* [Enterprise BI with SQL Data Warehouse and Azure Data Factory](https://aka.ms/EnterpriseBISQLDW)
+* [Stream Processing with Databricks - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/data/stream-processing-databricks)
+* [Azure building blocks - Azure Resource Manager template library](https://github.com/Azure/template-building-blocks/wiki)
+
+I also created several videos:
+
+### Enterprise BI with SQL Data Warehouse and Azure Data Factory explainer video
+
+I wrote the script, created the Powerpoint presentation, presented the video, and filmed the video myself in Microsoft Studio's self-service video suite.
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/yqh1yqwGS7g/0.jpg)](http://www.youtube.com/watch?v=yqh1yqwGS7g"Video Title")
+
+### What is Microsoft Azure explainer video
+
+This was the first in a proposed series of videos intended for an IT Pro audience to teach them basic concepts about cloud computing. I wrote, directed, produced, and edited this video. The only part of this video I didn't do was the animation and the voiceover.
+
+This is one of the most-viewed videos on the Azure YouTube channel with nearly 800,000 views.
+
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A"Video Title")
