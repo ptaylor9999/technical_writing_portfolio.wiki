@@ -2,7 +2,7 @@
 
 <img src="https://media.licdn.com/dms/image/v2/C5603AQG-p8aXhoZNqg/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1563298782236?e=1747267200&v=beta&t=HMiCzDevMigM8QkYjtitrJzTCOMlIf2Zrp3FB05H7Lg" width=80 height=80>
 
-Hello, and welcome to my technical writing portfolio! I've been a programmer writer, content developer, and technical writer for over thirty years. I have worked on a wide range of products, projects, and technologies. This wiki is a comprehensive, but not complete sample of the projects I've worked on.
+Hello, and welcome to my technical writing portfolio! I'm Peter Taylor and I've been a programmer writer, content developer, and technical writer for over thirty years. I have worked on a wide range of products, projects, and technologies. This wiki is a comprehensive, but not complete sample of the projects I've worked on.
 
 ## ByteDance/TikTok
 
