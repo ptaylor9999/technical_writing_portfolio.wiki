@@ -38,7 +38,7 @@ I also created several videos:
 
 I wrote the script, created the Powerpoint presentation, presented the video, and filmed the video myself in Microsoft Studio's self-service video suite.
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/yqh1yqwGS7g/0.jpg)](http://www.youtube.com/watch?v=yqh1yqwGS7g"Video Title")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/yqh1yqwGS7g/0.jpg)](http://www.youtube.com/watch?v=yqh1yqwGS7g)
 
 ### What is Microsoft Azure explainer video
 
@@ -46,4 +46,4 @@ This was the first in a proposed series of videos intended for an IT Pro audienc
 
 This is one of the most-viewed videos on the Azure YouTube channel with nearly 800,000 views.
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A"Video Title")
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A)
