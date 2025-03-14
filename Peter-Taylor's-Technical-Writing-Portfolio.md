@@ -47,3 +47,7 @@ This was the first in a proposed series of videos intended for an IT Pro audienc
 This is one of the most-viewed videos on the Azure YouTube channel with nearly 800,000 views.
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A)
+
+## Microsoft .Net SDK Team
+
+In 2004, I was actually the software development manager for the engineering team that built the content management and publishing system for Internet Explorer 5 and .Net Frameworks 1.0. But I did write a [blog for MSDN](http://blogs.msdn.com/petertaylor/) that discussed how the system worked. 
