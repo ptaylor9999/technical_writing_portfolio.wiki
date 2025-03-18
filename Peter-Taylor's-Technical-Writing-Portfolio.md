@@ -14,6 +14,11 @@ My first project was to create a new [Getting Started](https://partner.tiktoksho
 
 I was the Lead Programmer Writer for the [Amazon Ads API](https://advertising.amazon.com/API/docs) from 2019-2024. When I joined the team, the API was a small project that exposed eight RESTful resources for a single advertising program. As the API grew to almost 900 RESTful resource across 14 advertising programs. I wrote hundreds of pages of documentation about onboarding to the API, authentication and authorization, how to use the API, and API references. The original API references were all hand-written in markdown by the gateway engineers, and I converted them by hand to Swagger/OpenAPI specifications so they could be rendered using [swagger-ui](https://github.com/swagger-api/swagger-ui).
 
+Selected works:
+
+* When I joined the team, our customers had the most difficulty with [developer onboarding](https://web.archive.org/web/20180808111505/http://advertising.amazon.com/API/docs/guides/account_setup). I [expanded the content and restructured it into a learning path](https://advertising.amazon.com/API/docs/en-us/guides/onboarding/overview), laying out the discrete steps and decision points.
+* Authorization and authentication was the second hurdle our customers had to get over. The content when I joined the team was a [single document](https://web.archive.org/web/20180808111505/http://advertising.amazon.com/API/docs/guides/authorization) that our customers struggled with, so I expanded and [restructured the content into a learning path](https://advertising.amazon.com/API/docs/en-us/guides/get-started/overview) to make it easier to follow.
+
 This was the Amazon Ads Developer Portal when I joined the team: 
 
 <img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/Screenshot%202025-03-04%20142653.png?raw=true" height=50% width=50% />
