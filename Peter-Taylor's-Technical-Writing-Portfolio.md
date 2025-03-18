@@ -21,13 +21,13 @@ Selected works:
 
 This was the Amazon Ads Developer Portal when I joined the team: 
 
-<img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/Screenshot%202025-03-04%20142653.png?raw=true" height=50% width=50% />
+&nbsp; &nbsp; <img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/Screenshot%202025-03-04%20142653.png?raw=true" height=50% width=50% />
 
 &nbsp;
 
 And this is the Amazon Ads Advanced Tool Center five years later under my leadership:
 
-<img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2248.PNG?raw=true" height=30% width=30%/><img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2249.PNG?raw=true" height=30% width=30%/><img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2250.PNG?raw=true" height=30% width=30%/>
+&nbsp; &nbsp; <img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2248.PNG?raw=true" height=30% width=30%/><img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2249.PNG?raw=true" height=30% width=30%/><img src="https://github.com/ptaylor9999/technical_writing_portfolio/blob/main/images/IMG_2250.PNG?raw=true" height=30% width=30%/>
 
 ## Microsoft - Patterns and Practices - Azure Customer Advisory Team (CAT)
 
@@ -43,7 +43,7 @@ I also created several videos:
 
 I wrote the script, created the Powerpoint presentation, presented the video, and filmed the video myself in Microsoft Studio's self-service video suite.
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/yqh1yqwGS7g/0.jpg)](http://www.youtube.com/watch?v=yqh1yqwGS7g)
+&nbsp; &nbsp; [![IMAGE ALT TEXT](http://img.youtube.com/vi/yqh1yqwGS7g/0.jpg)](http://www.youtube.com/watch?v=yqh1yqwGS7g)
 
 ### What is Microsoft Azure explainer video
 
@@ -51,7 +51,7 @@ This was the first in a proposed series of videos intended for an IT Pro audienc
 
 This is one of the most-viewed videos on the Azure YouTube channel with nearly 800,000 views.
 
-[![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A)
+&nbsp; &nbsp; [![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A)
 
 ## Microsoft .Net SDK Team
 
