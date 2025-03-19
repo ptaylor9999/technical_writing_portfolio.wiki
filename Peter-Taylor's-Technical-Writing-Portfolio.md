@@ -53,6 +53,10 @@ This is one of the most-viewed videos on the Azure YouTube channel with nearly 8
 
 &nbsp; &nbsp; [![IMAGE ALT TEXT](http://img.youtube.com/vi/KXkBZCe699A/0.jpg)](http://www.youtube.com/watch?v=KXkBZCe699A)
 
+## Microsoft - Patent Group, Intellectual Property & Licensing
+
+In 2006, I changed careers completely and joined the Patent Group within Law and Corporate Affairs (now Corporate, External, and Legal Affairs). I was one of three Patent Engineers, hired to learn to write and prosecute software patents. I wrote 3-4 patents per months for nearly two years, and prosecuted hundreds of patents. While I was being mentored on patent drafting and prosecution, my primary subject areas were Microsoft Office and Developer Division technologies.
+
 ## Microsoft .Net SDK Team
 
 In 2004, I was actually the software development manager for the engineering team that built the content management and publishing system for Internet Explorer 5 and .Net Frameworks 1.0. But I did write a [blog for MSDN](https://web.archive.org/web/20050312121336/http://blogs.msdn.com/petertaylor/) that discussed how the system worked. 
