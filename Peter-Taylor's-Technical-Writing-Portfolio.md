@@ -31,7 +31,7 @@ And this is the Amazon Ads Advanced Tool Center five years later under my leader
 
 ## Microsoft - Patterns and Practices - Azure Customer Advisory Team (CAT)
 
-I joined the Patterns and Practices team in Azure CAT in 2016 as a Content Developer creating content for the [Azure Architecture Center](). The Patterns and Practices team had previously been in the Engineering Excellence organization and its charter was to teach customers about design patterns and best practices. When the team moved to Azure CAT, the charter transformed into developing design patterns for the cloud (Azure) and best practices for implementing architectures. 
+I joined the Patterns and Practices team in Azure CAT in 2016 as a Content Developer creating content for the [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/). The Patterns and Practices team had previously been in the Engineering Excellence organization and its charter was to teach customers about design patterns and best practices. When the team moved to Azure CAT, the charter transformed into developing design patterns for the cloud (Azure) and best practices for implementing architectures. 
 
 * [Enterprise BI with SQL Data Warehouse and Azure Data Factory](https://aka.ms/EnterpriseBISQLDW)
 * [Stream Processing with Databricks - Azure Architecture Center | Microsoft Learn](https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/data/stream-processing-databricks)
