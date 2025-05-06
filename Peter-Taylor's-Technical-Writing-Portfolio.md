@@ -62,3 +62,7 @@ In 2006, I changed careers completely and joined the Patent Group within Law and
 ## Microsoft .Net SDK Team
 
 In 2004, I was actually the software development manager for the engineering team that built the content management and publishing system for Internet Explorer 5 and .Net Frameworks 1.0. But I did write a [blog for MSDN](https://web.archive.org/web/20050312121336/http://blogs.msdn.com/petertaylor/) that discussed how the system worked. 
+
+## Microsoft Internet Explorer 5 Team
+
+I was hired as a full time employee (FTE) in January 2000. I was a programmer writer working on dynamic HTML (DHTML) for Internet Explorer 5. However, my first project on the team was filling in for another programmer writer to write the [DirectPlay](https://github.com/ptaylor9999/technical_writing_portfolio/wiki/DirectX-8.0-%E2%80%90-DirectPlay-Documentation) documentation for DirectX 8.0. DirectPlay was a new technology to enable network gaming on LANs and the Internet.  
